@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="assets/stack.svg" alt="Tech stack marquee" width="100%" />
+<img src="stack.svg" alt="Tech stack marquee" width="100%" />
 
 <br/>
 
@@ -16,13 +16,13 @@
 
 <br/><br/>
 
-<img src="assets/terminal.svg" alt="Terminal intro" width="100%" />
+<img src="terminal.svg" alt="Terminal intro" width="100%" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/github/followers/Sannny007?style=for-the-badge&logo=github&color=0d1117&labelColor=7c3aed" alt="Followers" />
 <img src="https://img.shields.io/github/stars/Sannny007?style=for-the-badge&logo=github&color=0d1117&labelColor=7c3aed" alt="Stars" />
-<img src="https://img.shields.io/github/repos/Sannny007?style=for-the-badge&logo=github&color=0d1117&labelColor=7c3aed" alt="Repos" />
+
 
 <br/><br/>
 
