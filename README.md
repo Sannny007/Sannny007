@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Sanny Sharma - animated hero" width="100%" />
+<img src="assets/hero.svg" alt="Sanny Sharma - build log" width="100%" />
 
 <br/>
 
-<img src="stack.svg" alt="Tech stack marquee" width="100%" />
+<img src="stack.svg" alt="Tech stack" width="100%" />
 
 <br/>
 
@@ -20,24 +20,23 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/github/followers/Sannny007?style=for-the-badge&logo=github&color=0d1117&labelColor=7c3aed" alt="Followers" />
-<img src="https://img.shields.io/github/stars/Sannny007?style=for-the-badge&logo=github&color=0d1117&labelColor=7c3aed" alt="Stars" />
-
+<img src="https://img.shields.io/github/followers/Sannny007?style=flat-square&logo=github&color=ffb000&labelColor=0b0f14" alt="Followers" />
+<img src="https://img.shields.io/github/stars/Sannny007?style=flat-square&logo=github&color=ffb000&labelColor=0b0f14" alt="Stars" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=Sannny007&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" alt="Streak" />
+<img src="https://streak-stats.demolab.com/?user=Sannny007&hide_border=true&background=0B0F14&ring=FFB000&fire=FFB000&currStreakLabel=FFB000&currStreakNum=E6EDF3&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E&stroke=222B36" alt="Streak" />
 
 <br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sannny007/Sannny007/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sannny007/Sannny007/output/github-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Sannny007/Sannny007/output/github-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Sannny007/Sannny007/output/github-snake-dark.svg" />
 </picture>
 
-<br/>
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=140&section=footer&reversed=true" width="100%" />
+<sub>// blank screen → shipped</sub>
 
 </div>
