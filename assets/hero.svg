@@ -1,128 +1,57 @@
-<svg width="900" height="320" viewBox="0 0 900 320" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="320" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0a0a18"/>
-      <stop offset="1" stop-color="#160b30"/>
-    </linearGradient>
-    <linearGradient id="bd" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#7c3aed">
-        <animate attributeName="stop-color" values="#7c3aed;#06b6d4;#ec4899;#7c3aed" dur="6s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="1" stop-color="#06b6d4">
-        <animate attributeName="stop-color" values="#06b6d4;#ec4899;#7c3aed;#06b6d4" dur="6s" repeatCount="indefinite"/>
-      </stop>
-    </linearGradient>
-    <linearGradient id="nm" x1="0" y1="0" x2="500" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
-      <stop stop-color="#c4b5fd"/>
-      <stop offset="0.5" stop-color="#67e8f9"/>
-      <stop offset="1" stop-color="#f9a8d4"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-250 0;250 0;-250 0" dur="8s" repeatCount="indefinite"/>
-    </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="45"/>
-    </filter>
-    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
-      <path d="M30 0H0V30" stroke="#ffffff" stroke-opacity="0.05"/>
-    </pattern>
-    <clipPath id="card">
-      <rect x="8" y="8" width="884" height="304" rx="26"/>
-    </clipPath>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340">
+<defs>
+<pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ffffff" stroke-opacity="0.035"/></pattern>
+<pattern id="g2" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#ffffff" stroke-opacity="0.07"/></pattern>
+</defs>
+<rect x="1" y="1" width="898" height="338" rx="14" fill="#0b0f14" stroke="#222b36" stroke-width="2"/>
+<rect x="1" y="1" width="898" height="338" rx="14" fill="url(#g1)"/>
+<rect x="1" y="1" width="898" height="338" rx="14" fill="url(#g2)"/>
 
-  <rect x="8" y="8" width="884" height="304" rx="26" fill="url(#bg)"/>
+<g stroke="#ffb000" stroke-width="2" fill="none">
+<path d="M18 40V18H40"/><path d="M860 18H882V40"/><path d="M18 300V322H40"/><path d="M882 300V322H860"/>
+</g>
 
-  <g clip-path="url(#card)">
-    <rect width="900" height="320" fill="url(#grid)"/>
+<text x="44" y="52" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#8b949e" letter-spacing="2">// BUILD LOG 2027</text>
+<circle cx="52" cy="76" r="4" fill="#22c55e"/>
+<circle cx="52" cy="76" r="4" fill="#22c55e"><animate attributeName="r" values="4;11;4" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0;0.6" dur="2s" repeatCount="indefinite"/></circle>
+<text x="66" y="80" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#9ca3af">building Nexora</text>
 
-    <circle r="110" fill="#7c3aed" opacity="0.45" filter="url(#glow)">
-      <animate attributeName="cx" values="120;320;120" dur="9s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="60;170;60" dur="9s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="120" fill="#06b6d4" opacity="0.35" filter="url(#glow)">
-      <animate attributeName="cx" values="780;600;780" dur="11s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="260;150;260" dur="11s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="80" fill="#ec4899" opacity="0.3" filter="url(#glow)">
-      <animate attributeName="cx" values="450;540;450" dur="13s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="310;260;310" dur="13s" repeatCount="indefinite"/>
-    </circle>
+<text x="44" y="148" font-family="Consolas, 'Courier New', monospace" font-size="52" font-weight="700" fill="#e6edf3" letter-spacing="1">SANNY SHARMA</text>
+<rect x="44" y="160" height="4" fill="#ffb000"><animate attributeName="width" values="0;330;330;0" keyTimes="0;0.2;0.9;1" dur="12s" repeatCount="indefinite"/></rect>
 
-    <rect y="0" width="2" height="320" fill="#ffffff" opacity="0.08">
-      <animate attributeName="x" values="-10;910" dur="7s" repeatCount="indefinite"/>
-    </rect>
+<text x="44" y="206" font-family="Consolas, 'Courier New', monospace" font-size="24" font-weight="700" fill="#ffb000">&gt;</text>
+<text x="84" y="206" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#e6edf3" opacity="0">BTech CSE student<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.000;0.030;0.210;0.240;1" dur="16s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0;0 0;0 -10;0 -10" keyTimes="0;0.000;0.030;0.210;0.240;1" dur="16s" repeatCount="indefinite"/></text>
+<text x="84" y="206" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#e6edf3" opacity="0">Full Stack Developer<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.280;0.460;0.490;1" dur="16s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0;0 0;0 -10;0 -10" keyTimes="0;0.250;0.280;0.460;0.490;1" dur="16s" repeatCount="indefinite"/></text>
+<text x="84" y="206" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#e6edf3" opacity="0">React + TypeScript + Node<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.500;0.530;0.710;0.740;1" dur="16s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0;0 0;0 -10;0 -10" keyTimes="0;0.500;0.530;0.710;0.740;1" dur="16s" repeatCount="indefinite"/></text>
+<text x="84" y="206" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#e6edf3" opacity="0">Learning GenAI &amp; agents<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.750;0.780;0.960;0.990;1" dur="16s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0;0 0;0 -10;0 -10" keyTimes="0;0.750;0.780;0.960;0.990;1" dur="16s" repeatCount="indefinite"/></text>
 
-    <circle cx="90" r="2" fill="#fff">
-      <animate attributeName="cy" values="310;10" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.8;0" dur="7s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="240" r="2" fill="#a78bfa">
-      <animate attributeName="cy" values="310;10" dur="9s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.8;0" dur="9s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="410" r="2" fill="#67e8f9">
-      <animate attributeName="cy" values="310;10" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.8;0" dur="6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="600" r="2" fill="#fff">
-      <animate attributeName="cy" values="310;10" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.8;0" dur="8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="840" r="2" fill="#f9a8d4">
-      <animate attributeName="cy" values="310;10" dur="10s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.8;0" dur="10s" repeatCount="indefinite"/>
-    </circle>
-  </g>
+<text x="44" y="282" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#8b949e">blank screen</text>
+<text x="548" y="282" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#8b949e">shipped</text>
+<rect x="44" y="292" width="504" height="8" rx="2" fill="#161d27" stroke="#2a3441"/>
+<rect x="44" y="292" height="8" rx="2" fill="#ffb000"><animate attributeName="width" values="0;504;504;0" keyTimes="0;0.62;0.94;1" dur="12s" repeatCount="indefinite"/></rect>
 
-  <rect x="8" y="8" width="884" height="304" rx="26" stroke="url(#bd)" stroke-width="2"/>
-  <path d="M40 9.5H860" stroke="#ffffff" stroke-opacity="0.25"/>
+<rect x="610" y="48" width="250" height="196" rx="8" fill="none" stroke="#ffb000" stroke-width="2" stroke-dasharray="892" stroke-dashoffset="892">
+<animate attributeName="stroke-dashoffset" values="892;892;0;0;892" keyTimes="0;0.02;0.18;0.94;1" dur="12s" repeatCount="indefinite"/>
+</rect>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.18;0.21;0.94;1" dur="12s" repeatCount="indefinite"/>
+<path d="M610 74H860" stroke="#ffb000" stroke-opacity="0.6"/>
+<circle cx="624" cy="61" r="3" fill="#ffb000"/><circle cx="636" cy="61" r="3" fill="#ffb000" fill-opacity="0.6"/><circle cx="648" cy="61" r="3" fill="#ffb000" fill-opacity="0.3"/>
+</g>
 
-  <!-- status pill -->
-  <rect x="60" y="48" width="250" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.15"/>
-  <circle cx="80" cy="65" r="5" fill="#22c55e"/>
-  <circle cx="80" cy="65" r="5" fill="#22c55e" opacity="0.5">
-    <animate attributeName="r" values="5;12;5" dur="2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <text x="98" y="70" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#d1d5db">Currently building Nexora</text>
+<rect x="731" y="140" width="8" height="18" fill="#e6edf3" opacity="0">
+<animate attributeName="opacity" values="0;1;0;1;0;1;0;0" keyTimes="0;0.02;0.05;0.08;0.11;0.14;0.17;1" dur="12s" repeatCount="indefinite"/>
+</rect>
 
-  <!-- name -->
-  <text x="60" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="2" fill="url(#nm)">SANNY SHARMA</text>
+<rect x="622" y="86" width="226" height="18" rx="3" fill="#ffb000" fill-opacity="0.25" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.240;0.270;0.94;1" dur="12s" repeatCount="indefinite"/></rect>
+<rect x="622" y="114" width="226" height="52" rx="4" fill="#ffb000" fill-opacity="0.45" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.320;0.350;0.94;1" dur="12s" repeatCount="indefinite"/></rect>
+<rect x="622" y="176" width="70" height="50" rx="4" fill="#ffb000" fill-opacity="0.2" stroke="#ffb000" stroke-opacity="0.6" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.420;0.450;0.94;1" dur="12s" repeatCount="indefinite"/></rect>
+<rect x="700" y="176" width="70" height="50" rx="4" fill="#ffb000" fill-opacity="0.2" stroke="#ffb000" stroke-opacity="0.6" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.480;0.510;0.94;1" dur="12s" repeatCount="indefinite"/></rect>
+<rect x="778" y="176" width="70" height="50" rx="4" fill="#ffb000" fill-opacity="0.2" stroke="#ffb000" stroke-opacity="0.6" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.540;0.570;0.94;1" dur="12s" repeatCount="indefinite"/></rect>
 
-  <!-- animated roles -->
-  <text x="60" y="215" font-family="Consolas, 'Courier New', monospace" font-size="28" font-weight="700" fill="#67e8f9">&gt;
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
-  </text>
-
-  <text x="92" y="215" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#e9d5ff" opacity="0">Full Stack Developer
-    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="12s" repeatCount="indefinite"/>
-    <animateTransform attributeName="transform" type="translate" values="0 14;0 0;0 0;0 -14;0 -14" keyTimes="0;0.03;0.22;0.25;1" dur="12s" repeatCount="indefinite"/>
-  </text>
-  <text x="92" y="215" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#e9d5ff" opacity="0">React + TypeScript Engineer
-    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.28;0.47;0.5;1" dur="12s" repeatCount="indefinite"/>
-    <animateTransform attributeName="transform" type="translate" values="0 14;0 14;0 0;0 0;0 -14;0 -14" keyTimes="0;0.25;0.28;0.47;0.5;1" dur="12s" repeatCount="indefinite"/>
-  </text>
-  <text x="92" y="215" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#e9d5ff" opacity="0">Node.js Backend Builder
-    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.53;0.72;0.75;1" dur="12s" repeatCount="indefinite"/>
-    <animateTransform attributeName="transform" type="translate" values="0 14;0 14;0 0;0 0;0 -14;0 -14" keyTimes="0;0.5;0.53;0.72;0.75;1" dur="12s" repeatCount="indefinite"/>
-  </text>
-  <text x="92" y="215" font-family="Consolas, 'Courier New', monospace" font-size="28" fill="#e9d5ff" opacity="0">Learning GenAI &amp; Agents
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.78;0.97;1" dur="12s" repeatCount="indefinite"/>
-    <animateTransform attributeName="transform" type="translate" values="0 14;0 14;0 0;0 0;0 -14" keyTimes="0;0.75;0.78;0.97;1" dur="12s" repeatCount="indefinite"/>
-  </text>
-
-  <!-- moving underline -->
-  <rect x="60" y="250" height="3" rx="1.5" fill="url(#bd)">
-    <animate attributeName="width" values="0;380;0" dur="4s" repeatCount="indefinite"/>
-  </rect>
-
-  <text x="60" y="285" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#9ca3af">React  |  TypeScript  |  Node  |  PostgreSQL  |  Docker  |  Python</text>
-
-  <!-- rotating rings -->
-  <circle cx="780" cy="160" r="78" stroke="#7c3aed" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="6 10">
-    <animateTransform attributeName="transform" type="rotate" from="0 780 160" to="360 780 160" dur="18s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="780" cy="160" r="54" stroke="#06b6d4" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="3 8">
-    <animateTransform attributeName="transform" type="rotate" from="360 780 160" to="0 780 160" dur="12s" repeatCount="indefinite"/>
-  </circle>
-  <text x="780" y="172" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="34" font-weight="700" fill="#e9d5ff">&lt;/&gt;</text>
+<g opacity="0" transform="rotate(-8 735 274)">
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.640;0.670;0.94;1" dur="12s" repeatCount="indefinite"/>
+<rect x="673" y="252" width="124" height="34" rx="4" fill="#0b0f14" stroke="#22c55e" stroke-width="2"/>
+<text x="735" y="276" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#22c55e" letter-spacing="3">SHIPPED</text>
+</g>
 </svg>
